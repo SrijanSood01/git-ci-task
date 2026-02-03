@@ -1,0 +1,10 @@
+Continuous Integration (CI) is a software development practice where code changes are automatically tested and integrated into a shared repository.
+
+Benefit:
+CI helps detect bugs early by automatically testing code whenever changes are made.
+Benefit:
+CI helps detect bugs early by automatically testing code whenever changes are made.
+CI helps detect bugs early by automatically testing code whenever changes are made.
+
+Benefit:
+CI helps detect bugs early by automatically testing code whenever changes are made.
