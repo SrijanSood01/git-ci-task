@@ -8,3 +8,6 @@ CI helps detect bugs early by automatically testing code whenever changes are ma
 
 Benefit:
 CI helps detect bugs early by automatically testing code whenever changes are made.
+
+Main Branch Note:
+This Content belongs to the main branch.
